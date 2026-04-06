@@ -1,0 +1,46 @@
+# Build artifacts
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Test results and coverage
+TestResults/
+*.trx
+coverage/
+coverage.*
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local app settings / secrets
+appsettings.Development.local.json
+appsettings.Local.json
+
+# Environment files
+.env
+.env.*
+
+# Entity Framework local artifacts
+*.db
+*.db-shm
+*.db-wal

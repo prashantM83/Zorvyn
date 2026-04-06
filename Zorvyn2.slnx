@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Zorvyn2.Api/Zorvyn2.Api.csproj" />
+  <Project Path="Zorvyn2.BAL/Zorvyn2.BAL.csproj" />
+  <Project Path="Zorvyn2.DAL/Zorvyn2.DAL.csproj" />
+  <Project Path="Zorvyn2.DataContract/Zorvyn2.DataContract.csproj" />
+  <Project Path="Zorvyn2.Tests/Zorvyn2.Tests.csproj" />
+</Solution>
